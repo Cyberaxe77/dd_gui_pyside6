@@ -1,0 +1,8 @@
+[project]
+name = "dd-gui"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.6"
+dependencies = [
+    "pyside6>=6.0.0",
+]
